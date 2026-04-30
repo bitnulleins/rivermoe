@@ -38,7 +38,7 @@ deep-river = "^0.2.8"
 python-dotenv = "^1.0.1"
 
 [tool.poetry.dev-dependencies]
-bandit = "^1.7.1"
+bandit = "^1.9.4"
 black = {version = "^22.3.0", allow-prereleases = true}
 darglint = "^1.8.1"
 isort = {extras = ["colors"], version = "^5.10.1"}
