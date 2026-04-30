@@ -63,7 +63,7 @@ mkdocs-material = ">=8.1.11"
 mkdocs-jupyter = ">=0.20.0"
 notebook = "^7.3.2"
 ipykernel = "^6.29.5"
-matplotlib = "^3.10.0"
+matplotlib = "^3.10.9"
 watermark = "^2.5.0"
 
 [tool.black]
