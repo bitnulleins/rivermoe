@@ -64,7 +64,7 @@ mkdocs-jupyter = ">=0.20.0"
 notebook = "^7.3.2"
 ipykernel = "^6.29.5"
 matplotlib = "^3.10.0"
-watermark = "^2.5.0"
+watermark = "^2.6.0"
 
 [tool.black]
 # https://github.com/psf/black
