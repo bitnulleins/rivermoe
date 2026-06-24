@@ -22,7 +22,7 @@ jobs:
 
       - name: Load cached venv
         id: cached-poetry-dependencies
-        uses: actions/cache@v3
+        uses: actions/cache@v6.0.0
         with:
           path: .venv
 
